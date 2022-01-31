@@ -1,0 +1,1 @@
+Scanner is implemented as [DFSA](https://drive.google.com/file/d/1K_3kIBpWIVV9Ib_igMDeioFE1sxYW1xw/view?usp=sharing).
